@@ -1,0 +1,4 @@
+case_id,reset,enable,input_a,input_b,expected_output,observed_output,result,notes
+V1-Normal,0,1,1,1,1,1,PASS,Normal operation
+V2-Empty,0,1,,1,INVALID,INVALID,PASS,Missing input flagged - not replaced silently
+V3-Violation,1,1,1,1,0,0,PASS,Reset has priority over enable
